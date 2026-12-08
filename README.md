@@ -1,6 +1,8 @@
 ### 👋 Hi, I'm Bruno (@brunogueuning)
 
-> *"Plot twist: I hated school as a kid, fell in love with studying in my mid-40s, and now I'm spending my retirement deep-diving into IT and cybersecurity. While people my age are pruning roses or restoring classic cars, I'm hunting vulnerabilities and breaking virtual machines. Better late than never!"*
+> *"After more than 30 years as an entrepreneur, I am embarking on a new professional chapter in cybersecurity, with a strong focus on Governance, Risk and Compliance (GRC).
+
+My ambition is to combine business experience with cybersecurity expertise to help SMEs manage digital risks, strengthen their resilience and ensure business continuity."*
 
 * 🌱 **Currently learning:** Cybersecurity, Risk Management (GRC) & IT Infrastructure
 * 👀 **Interested in:** Governance, Risk & Compliance (ISO 27001 / NIST CSF), System Security & Data Science

@@ -7,6 +7,12 @@
 
 ---
 
+### 🎓 Harvard University — CS50
+
+- **CS50's Introduction to Cybersecurity** — December 2026
+- [View Certificate](https://certificates.cs50.io/af04c7c2-3faf-4bbe-bf3d-458151b89f7f.pdf?size=letter)
+- Final Project: *Hackers Heat Up Supermarket Fridges*
+- Focus: IoT Security, IT/OT Systems, Risk Management and Business Continuity
 
 ### 🏅 Certifications & Badges (Cisco Networking Academy)
 * 🛡️ **[Introduction to Cybersecurity](https://credly.com)** — *Verified via Credly*
@@ -17,3 +23,6 @@
 
 - ### 📫 Connect with me
 [![LinkedIn](https://shields.io)](https://linkedin.com)
+
+
+
